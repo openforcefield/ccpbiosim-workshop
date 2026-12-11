@@ -658,7 +658,7 @@ Note that since the `Interchange` only contains crontonate and has no box vector
 
 
 ```python
-from openff.interchange.components._packmol import UNIT_CUBE, pack_box
+from openff.packmol import UNIT_CUBE, pack_box
 from openff.toolkit import unit
 
 water = Molecule.from_mapped_smiles("[H:2][O:1][H:3]")
